@@ -35,4 +35,4 @@ Hopefully you can visualise, that in order for an object to move, there needs to
 # Clarifying the difference between points and transforms
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=F=ma
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\vec{a}=(\sum_{n=0}^{N}\vec{F_n}})/m
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\vec{a}=(\sum_{n=0}^{N}\vec{F_n}})/m
